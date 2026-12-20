@@ -1,11 +1,7 @@
-Got it ✅  
-Since you said "yes," I’ll create a **polished `README.md`** for your IPL 2022 Capstone Project so you can directly use it on GitHub.  
 
-***
+#  IPL 2022 Data Analysis – Capstone Project
 
-# 🏏 IPL 2022 Data Analysis – Capstone Project
-
-## 📌 Overview
+##  Overview
 This project performs an **Exploratory Data Analysis (EDA)** of the **2022 Indian Premier League (IPL)** season using Python.  
 It explores **team performances**, **player statistics**, and **match outcomes** to uncover patterns and insights through **data visualization**.
 
@@ -13,7 +9,7 @@ The dataset (`IPL.csv`) contains detailed match-by-match stats for all **74 game
 
 ***
 
-## 📂 Dataset
+##  Dataset
 **File:** `IPL.csv`  
 **Rows:** 74 matches  
 **Columns:** 21 features including:
@@ -28,7 +24,7 @@ The dataset (`IPL.csv`) contains detailed match-by-match stats for all **74 game
 
 ***
 
-## 🎯 Objectives
+##  Objectives
 1. **Data Loading & Cleaning**  
    - Load CSV into Pandas DataFrame  
    - Handle formatting issues (dates, text, numerical values)  
@@ -52,7 +48,7 @@ The dataset (`IPL.csv`) contains detailed match-by-match stats for all **74 game
 
 ***
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - **Python 3**
 - **Pandas** – Data manipulation  
 - **NumPy** – Numerical computations  
@@ -61,14 +57,14 @@ The dataset (`IPL.csv`) contains detailed match-by-match stats for all **74 game
 
 ***
 
-## 📊 Example Insights
+##  Example Insights
 - Teams that chose to **field first** after winning the toss had noticeable success rates.  
 - **Jos Buttler** and **Quinton de Kock** were among the top scorers.  
 - **Yuzvendra Chahal’s 5–40** and **Jasprit Bumrah’s 5–10** were standout bowling figures.  
 
 ***
 
-## 🚀 How to Run
+##  How to Run
 1. Clone the repository:
    ```bash
    git clone https://github.com/yourusername/IPL-2022-EDA.git
@@ -85,7 +81,7 @@ The dataset (`IPL.csv`) contains detailed match-by-match stats for all **74 game
 
 ***
 
-## 📌 Future Improvements
+##  Future Improvements
 - Add **interactive dashboards** using Plotly or Power BI  
 - Perform **predictive modeling** for match outcomes  
 - Include data from **multiple IPL seasons** for trend analysis  
